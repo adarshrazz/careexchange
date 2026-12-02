@@ -6,7 +6,7 @@
 **Architecture:** RESTful web application\
 **Backend:** Node.js, Express.js\
 **Database:** PostgreSQL\
-**Frontend:** HTML, CSS, Vanilla JavaScript\
+**Frontend:** HTML, CSS, JavaScript\
 **Current development status:** Core backend modules implemented;
 frontend integration in progress
 
